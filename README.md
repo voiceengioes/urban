@@ -1,4 +1,4 @@
-# Green Grocer
+# Disease_Prediction
 
 ## Learning Goals
 
